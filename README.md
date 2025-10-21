@@ -18,6 +18,18 @@ From multi-tenant SaaS apps to intelligent CRMs, I merge modern backend architec
 
 ---
 
+### 💫 Process: The ORBIT Framework
+
+🚀 **ORBIT** is how I build, automate, and scale digital systems — clear, modular, and AI-assisted at every stage.
+
+**O — Outline** goals, scope, and user flow, defining the stack, success metrics, and overall direction.  
+**R — Research** data, logic, and integrations to shape a clear, validated blueprint for the build.  
+**B — Build** systems, interfaces, and workflows with modular, scalable code.  
+**I — Integrate** tools, automations, and services for seamless end-to-end functionality.  
+**T — Test** thoroughly, optimise performance, and deliver a fully documented, launch-ready product.
+
+---
+
 ### 🧩 Core Stack
 
 #### ⚙️ Languages & Frameworks
