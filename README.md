@@ -59,27 +59,15 @@ From multi-tenant SaaS apps to intelligent CRMs, I merge modern backend architec
 
 ---
 
-### 🔬 Current Projects (WIP)
+### 🧪 Selected Work
 
-#### 🧾 ProjectMENU
+Most of my active projects and AI systems are developed under [**Nought Digital**](https://github.com/Nought-Digital).
 
-Got allergies or dietary requirements?  
-Eating out shouldn’t feel like a gamble. **ProjectMENU** helps diners instantly see which meals are safe — without the drama. Built for inclusivity, powered by data.
+Recent focus areas include:
 
-#### 🌿 ProjectFORAGE
-
-A global community mapping the world’s edible landscape, from hedgerow berries to coastal greens.  
-**ProjectFORAGE** connects people to the wild food growing around them.
-
-#### 📦 ProjectLISTR
-
-Tired of manually relisting across eBay, Vinted, or Depop?  
-**ProjectLISTR** uses automation and machine learning to cross-list, optimise titles, and suggest prices for your listings, everywhere, without the grind.
-
-#### 🏷️ ProjectAUCTION
-
-A smarter, more transparent way to bid, buy, and sell.  
-**ProjectAUCTION** uses behavioural data and predictive models to forecast prices and surface genuine value. Real auctions, done right.
+- AI-assisted product design & automation workflows
+- Multi-tenant Laravel + Filament SaaS platforms
+- Python-based data, algorithmic, and decision-support systems
 
 ---
 
