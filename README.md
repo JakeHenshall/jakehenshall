@@ -1,139 +1,203 @@
-# 👋 Hey, I'm Jake Henshall
+<div align="center">
 
-🚀 **Full Stack Developer & AI Engineer**  
-I architect AI-powered platforms and automation systems using **Laravel**, **Python**, **LangChain**, and **vector databases**.  
-I build scalable backends, intelligent retrieval pipelines (RAG), and ship production-ready features fast.
+```
+     ██╗ █████╗ ██╗  ██╗███████╗
+     ██║██╔══██╗██║ ██╔╝██╔════╝
+     ██║███████║█████╔╝ █████╗
+██   ██║██╔══██║██╔═██╗ ██╔══╝
+╚█████╔╝██║  ██║██║  ██╗███████╗
+ ╚════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
+   H E N S H A L L  ·  N O U G H T   D I G I T A L
+```
 
-I own problems end-to-end — turning ambiguity into working systems that automate real workloads and scale reliably.
+<a href="https://nought.digital">
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&pause=1200&color=33FF00&center=true&vCenter=true&width=640&height=50&lines=Intelligent+systems.+Properly+engineered.;Think.+Break.+Build.;No+theatre.+No+black+box.;Less+talk.+More+done." alt="Intelligent systems. Properly engineered." />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=JakeHenshall&style=flat-square&color=33ff00&label=YOU+ARE+VISITOR+%23" alt="Visitor counter" />
+
+</div>
+
+```text
+NOUGHT-DOS v12.0  (C) Cheshire, UK
+Memory test ........ 12+ years commercial experience   OK
+Loading AI.SYS ..... one capability in the toolkit     OK
+Loading SALES.SYS .. hand-offs to engineering: 0       SKIPPED
+C:\> _
+```
+
+## 👋 Hey, I'm Jake
+
+I run **[Nought Digital](https://nought.digital)**, an AI-first software architecture and engineering studio in Cheshire, UK.
+
+We design and build AI-powered workflows, bespoke software and the integrations that hold them together, plus websites, SaaS, native apps and legacy modernisation. It's all built to cope with real data, real users and real edge cases.
+
+> **We don't start with AI. We start with the problem.**
+> AI is one capability in the toolkit, not the answer to every problem.
 
 ---
 
-## 🧠 What I Do
+## 🧠 What I build
 
-- Architect **backend platforms** with Laravel, Python, and GoLang
-- Build **AI automation pipelines** using LangChain, Supabase, and vector DBs (Pinecone/Qdrant)
-- Develop **RAG systems**, semantic search, and LLM function-calling logic
-- Ship full-stack applications with React, Next.js, and TypeScript
-- Implement CI/CD (GitHub Actions + Docker) for zero-downtime releases
-- Standardise engineering practices across distributed teams
-
----
-
-## 💡 Key Achievements
-
-![AI Automation](https://img.shields.io/badge/AI_Automation-70%25_Reduction-00D9FF?style=flat-square)
-![Platforms Built](https://img.shields.io/badge/Platforms_Built-15+-00D9FF?style=flat-square)
-![CI/CD](https://img.shields.io/badge/CI/CD-50%25_Faster-00D9FF?style=flat-square)
-![Revenue Uplift](https://img.shields.io/badge/Revenue_Uplift-40%25-00D9FF?style=flat-square)
-
-- Built production-grade AI automation pipelines that reduced manual workload by **70%**
-- Architected **15+ scalable platforms** with Laravel, Python, and TypeScript
-- Designed automated CI/CD pipelines that cut deployment time by **50%**
-- Optimised Shopify & WooCommerce platforms, generating up to **40% revenue uplift**
+| | |
+|---|---|
+| 🤖 **AI & intelligent systems** | AI solutions architecture (workflows, agent roles, approval gates) · agentic AI & automation with human review · AI engineering pipelines with QA and security checks built around your repository |
+| 🧩 **Software & applications** | Bespoke software & SaaS · websites & web apps · iOS, macOS & desktop apps (Swift, SwiftUI, Tauri) · MVPs & product development |
+| 🛠️ **Modernisation & specialist work** | Legacy modernisation: staged upgrades, not a big-bang rewrite · WordPress & SuperControl · white-label engineering for agencies · contract & overflow |
 
 ---
 
-## ⚙️ Core Stack
+## 🔁 How I work: Think. Break. Build.
 
-### **Languages & Frameworks**
+```mermaid
+flowchart LR
+    T["🧠 Think<br/>Understand the problem,<br/>challenge the brief"] --> B["🔨 Break<br/>Split into decisions, risks<br/>and small increments"]
+    B --> D["🚀 Build<br/>Ship the smallest reliable<br/>version, improve from evidence"]
+    D -. evidence .-> T
+```
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+**`01` Discover** → **`02` Design** → **`03` Build** → **`04` Validate** → **`05` Improve**
+
+Working software early. Decisions written down. Scope changes made visible. No endless meetings, and no six-month build before you see anything that works.
+
+---
+
+## 🧪 Selected work
+
+### ◼ [XLISTR](https://nought.digital/work/xlistr): independent product
+An AI-assisted multichannel resale platform that brings iOS capture, central inventory and listing review into one workflow.
+<kbd>Swift</kbd> <kbd>Laravel</kbd> <kbd>Filament</kbd> <kbd>Marketplace APIs</kbd>
+
+### ◼ [Quiteful](https://quiteful.com): hospitality SaaS
+Multi-tenant hospitality data with validation, APIs and a single source of truth across connected experiences.
+<kbd>Hospitality</kbd> <kbd>SaaS</kbd> <kbd>APIs</kbd>
+
+### ◼ [Parts Resolve](https://partsresolve.com): automotive data
+Evidence-backed vehicle-parts matching, supplier flows and traceable API results.
+<kbd>Automotive</kbd> <kbd>Data</kbd> <kbd>APIs</kbd>
+
+### ◼ SuperControl: specialist practice
+Independent website design, booking integrations and operational tools around an existing SuperControl PMS.
+<kbd>WordPress</kbd> <kbd>Booking</kbd> <kbd>Integrations</kbd>
+
+### ◼ Nought Local: 🚧 under construction 🚧
+A macOS-first WordPress desktop app. Still being built.
+<kbd>macOS</kbd> <kbd>WordPress</kbd>
+
+### ◼ Nought Orchestrator: 🚧 in development 🚧
+*Separate pipelines. One intelligent workflow.* Routes work across Development & QA, Security, Accessibility, Performance and Business pipelines, running steps in parallel where it's safe and keeping a human in control.
+
+<details>
+<summary><b>🕹️ Side projects</b> (click to expand)</summary>
+
+<br/>
+
+- **[CraftTun](https://www.crafttun.com/)**: cross-platform desktop app for Craft CMS local development, with blueprints and container backends (OrbStack, Colima, Podman, Docker).
+- **[Forage Map](https://foragemap.com/)**: a community map for sharing and discovering wild food locations. Next.js + MapLibre.
+- **[A Little Bit Nuts](https://alittlebitnuts.com/)**: practical guides, restaurant checklists and FSA recall alerts for people living with severe allergies.
+
+</details>
+
+<details>
+<summary><b>🏢 Organisations I've worked with</b></summary>
+
+<br/>
+
+Arighi Bianchi · Latham's Steel Doors · AstraZeneca · Fletchers · Fluent Money · Pure Padel · The Snow Centre Manchester · Cycle SOS · Firstcom · ESA RISK · Syzygy Consulting · Patient Claim Line
+
+</details>
+
+---
+
+## ⚙️ Toolkit
+
+**Build**
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Filament](https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6B6B?style=for-the-badge&logo=rest&logoColor=white)
-![API](https://img.shields.io/badge/API-FF6B6B?style=for-the-badge&logo=api&logoColor=white)
-![Pest](https://img.shields.io/badge/Pest-7A1FA2?style=for-the-badge&logo=pest&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Craft CMS](https://img.shields.io/badge/Craft_CMS-E5422B?style=for-the-badge&logo=craftcms&logoColor=white)
 
-### **AI & Automation**
+**Native**
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
+**AI**
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6566F1?style=for-the-badge&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangSmith](https://img.shields.io/badge/LangSmith-FF6B35?style=for-the-badge&logo=langsmith&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-FF6B6B?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-Large_Language_Models-FF6B6B?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-ML-FF6B35?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-Claude-FF6B35?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-5D4AFF?style=for-the-badge&logo=pinecone&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-FF6D00?style=for-the-badge&logo=qdrant&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
 
-### **Platforms & Tools**
-
+**Ship**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-AI_Editor-000000?style=for-the-badge&logo=cursor&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
-![MapLibre](https://img.shields.io/badge/MapLibre-4264FB?style=for-the-badge&logo=maplibre&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![CraftCMS](https://img.shields.io/badge/Craft_CMS-E5422B?style=for-the-badge&logo=craftcms&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
-## 🚀 Process: The ORBIT Framework
+## 🐍 Snake
 
-**O — Outline** goals, scope, metrics, and system architecture  
-**R — Research** data, integrations, constraints, and validation  
-**B — Build** modular backend components, UI, and workflows  
-**I — Integrate** AI pipelines, external APIs, and automation layers  
-**T — Test** behaviour, load, performance, and documentation
-
----
-
-## 🧪 Selected Projects & Brands
-
-### 🔹 **Nought Digital** — Professional Engineering & AI Consultancy
-
-My core engineering brand where I build SaaS platforms, AI automation systems, RAG pipelines, and scalable backend infrastructure.  
-**Site:** https://nought.digital
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JakeHenshall/jakehenshall/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JakeHenshall/jakehenshall/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/JakeHenshall/jakehenshall/output/github-contribution-grid-snake.svg" />
+</picture>
+<br/>
+<sub>Like the Nokia 3310, but it eats my commits.</sub>
+</div>
 
 ---
 
-### 🔹 **CraftTun** — Craft CMS Development Tools
+## 📫 Send me your brief
 
-A cross-platform desktop application for managing Craft CMS local development environments. Create sites from scratch, import from backups, or use blueprints—all with containerised runtime support. Features include site management, blueprint system, container backends (OrbStack, Colima, Podman, Docker), Craft CMS 3.x/4.x/5.x integration, flexible routing, database tools, and development utilities.  
-**Site:** https://www.crafttun.com/
-
----
-
-### 🔹 **Forage Map** — Community Foraging SaaS
-
-A live, map-based web application allowing users to share, discover, and build a community around wild food locations.  
-A fully functioning platform demonstrating real-world SaaS delivery, built with Next.js and MapLibre for interactive mapping features.  
-**Site:** https://foragemap.com/
-
----
-
-### 🔹 **A Little Bit Nuts** — Allergy Blog & Guides
-
-Practical guides, restaurant checklists, and product breakdowns for people living with severe allergies. Features include eating-out safety guides, product recall alerts from the Food Standards Agency, tailored content by audience (adults, parents, teens), school allergy plans, cooking resources, leaderboard, and real-world strategies that actually work.  
-**Site:** https://alittlebitnuts.com/
-
----
-
-## 📫 Connect With Me
-
-[![Website](https://img.shields.io/badge/Website-nought.digital-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://nought.digital)
+[![Website](https://img.shields.io/badge/nought.digital-000000?style=for-the-badge&logo=google-chrome&logoColor=33FF00)](https://nought.digital)
+[![Brief](https://img.shields.io/badge/Map_the_problem_first-000000?style=for-the-badge&logo=target&logoColor=33FF00)](https://nought.digital/brief)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jakehenshall)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jakehenshall)
-[![Email](https://img.shields.io/badge/Email-jake@nought.digital-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jake@nought.digital)
+[![Email](https://img.shields.io/badge/jake@nought.digital-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jake@nought.digital)
+
+Direct to the person doing the work.
+
+<details>
+<summary><kbd>↑</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> <kbd>←</kbd> <kbd>→</kbd> <kbd>B</kbd> <kbd>A</kbd></summary>
+
+<br/>
+
+```text
+  ★ CHEAT ACTIVATED ★
+  +30 lives
+  Unlocked: "Good engineering doesn't need theatre.
+             It needs clear thinking, sound decisions
+             and something that works."
+```
+
+</details>
+
+<div align="center">
+<br/>
+
+![Best viewed in](https://img.shields.io/badge/best_viewed_in-Netscape_Navigator_4.0-008080?style=flat-square)
+![Resolution](https://img.shields.io/badge/optimised_for-800×600-C0C0C0?style=flat-square)
+![Made with](https://img.shields.io/badge/made_with-Notepad-000080?style=flat-square)
+![Y2K](https://img.shields.io/badge/Y2K-compliant-33FF00?style=flat-square)
+
+<sub>© 1999–2026 · Last updated with a 56k modem 📞</sub>
+
+</div>
