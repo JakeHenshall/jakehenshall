@@ -34,7 +34,11 @@ LIME = "#e6ff62"
 GOLD = "#9b701d"
 PINE = "#3d5135"
 
-W = 1200
+# Every panel carries a transparent margin of M on each side, so panels laid
+# flush in the README sit 2*M apart, whatever GitHub does with paragraphs.
+# Outer widths are 1200 (full), 600 (half) and 400 (third): one scale for all.
+M = 10
+W = 1200 - 2 * M
 PAD = 56
 
 FONT_FILES = {"sans": FONTS / "manrope.woff2", "mono400": FONTS / "plex400.woff2", "mono500": FONTS / "plex500.woff2"}
@@ -184,8 +188,9 @@ class Doc:
             fill, stroke, rx = self.card
             card = f'<rect x="0.75" y="0.75" width="{self.w - 1.5}" height="{self.h - 1.5}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="1.5"/>'
         reduce = "@media (prefers-reduced-motion:reduce){*{animation:none!important}}"
+        ow, oh = self.w + 2 * M, self.h + 2 * M
         svg = (
-            f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" viewBox="0 0 {self.w} {self.h}" '
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="{ow}" height="{oh}" viewBox="{-M} {-M} {ow} {oh}" '
             f'role="img" aria-label="{escape(self.title)}"><title>{escape(self.title)}</title>'
             f"<style>{self._fontface()}text{{font-kerning:normal}}{self.css}{reduce}</style>"
             f'{card}{"".join(self.parts)}</svg>'
@@ -257,7 +262,8 @@ def hero():
     d.add(arrow(bx2 + bw2 - 34, by + 21, 11, TEXT))
 
     # workflow panel
-    px, py, pw, ph = 648, 136, 496, 432
+    pw, ph = 496, 432
+    px, py = W - PAD - pw, 136
     d.add(
         '<defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">'
         f'<circle cx="2" cy="2" r="1.1" fill="{HIGH}"/></pattern>'
@@ -470,7 +476,7 @@ def process():
 # ---------------------------------------------------------------- cards
 
 
-def card(name, eyebrow, title, desc, tags, status=None, w=590, h=372, title_size=46, desc_size=19):
+def card(name, eyebrow, title, desc, tags, status=None, w=600 - 2 * M, h=372, title_size=46, desc_size=19):
     d = Doc(w, h, f"{title}: {desc}", fill=SURFACE, rx=22)
     p = 36
     d.text(p, p + 20, eyebrow.upper(), 13, 500, SAGE, kind="mono", ls=0.08)
@@ -503,7 +509,7 @@ def work():
     card("work-orchestrator.svg", "Nought Orchestrator", "Orchestrator",
          "Separate pipelines, one intelligent workflow. Routes work across QA, security and performance, with a human in control.",
          ["Claude Code", "Codex", "MCP", "CI"], status="IN DEVELOPMENT")
-    kw = dict(w=390, h=324, title_size=32, desc_size=16)
+    kw = dict(w=400 - 2 * M, h=324, title_size=32, desc_size=16)
     card("side-crafttun.svg", "Side project", "CraftTun",
          "Desktop app for Craft CMS local development, with blueprints and container backends.", ["Tauri", "Docker"], **kw)
     card("side-foragemap.svg", "Side project", "Forage Map",
@@ -590,7 +596,7 @@ def cta():
     d.save("cta.svg")
 
 
-def button(name, label, w=380, h=72):
+def button(name, label, w=400 - 2 * M, h=72):
     d = Doc(w, h, label, fill=SURFACE, rx=h / 2)
     d.text(30, h / 2 + 6, label, 18, 500, TEXT, ls=-0.01)
     d.add(f'<circle cx="{w - h / 2}" cy="{h / 2}" r="{h / 2 - 12}" fill="{TEXT}"/>')
